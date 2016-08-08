@@ -1,0 +1,29 @@
+# EffectLayer.PercentEffect Method (ColorSpectrum, DeviceKeys[], Double, Double, PercentEffectType)
+ 
+
+Draws a percent effect on the layer bitmap using DeviceKeys keys and a ColorSpectrum.
+
+**Namespace:**&nbsp;<a href="N_Aurora_EffectsEngine">Aurora.EffectsEngine</a><br />**Assembly:**&nbsp;Aurora (in Aurora.exe) Version: 1.0.0.0 (0.0.4.6)
+
+## Syntax
+
+**C#**<br />
+``` C#
+public void PercentEffect(
+	ColorSpectrum spectrum,
+	DeviceKeys[] keys,
+	double value,
+	double total,
+	PercentEffectType percentEffectType = PercentEffectType.Progressive
+)
+```
+
+
+#### Parameters
+&nbsp;<dl><dt>spectrum</dt><dd>Type: <a href="T_Aurora_EffectsEngine_ColorSpectrum">Aurora.EffectsEngine.ColorSpectrum</a><br />The ColorSpectrum to be used as a "Progress bar"</dd><dt>keys</dt><dd>Type: <a href="T_Aurora_Devices_DeviceKeys">Aurora.Devices.DeviceKeys</a>[]<br />The array of keys that the percent effect will be drawn on</dd><dt>value</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/643eft0t" target="_blank">System.Double</a><br />The current progress value</dd><dt>total</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/643eft0t" target="_blank">System.Double</a><br />The maxiumum progress value</dd><dt>percentEffectType (Optional)</dt><dd>Type: PercentEffectType<br />The percent effect type</dd></dl>
+
+## See Also
+
+
+#### Reference
+<a href="T_Aurora_EffectsEngine_EffectLayer">EffectLayer Class</a><br /><a href="Overload_Aurora_EffectsEngine_EffectLayer_PercentEffect">PercentEffect Overload</a><br /><a href="N_Aurora_EffectsEngine">Aurora.EffectsEngine Namespace</a><br />

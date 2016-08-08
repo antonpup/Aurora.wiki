@@ -1,0 +1,23 @@
+# ColorSpectrum.Rainbow Field
+ 
+
+A predefined rainbow ColorSpectrum
+
+**Namespace:**&nbsp;<a href="N_Aurora_EffectsEngine">Aurora.EffectsEngine</a><br />**Assembly:**&nbsp;Aurora (in Aurora.exe) Version: 1.0.0.0 (0.0.4.6)
+
+## Syntax
+
+**C#**<br />
+``` C#
+public static ColorSpectrum Rainbow
+```
+
+
+#### Field Value
+Type: <a href="T_Aurora_EffectsEngine_ColorSpectrum">ColorSpectrum</a>
+
+## See Also
+
+
+#### Reference
+<a href="T_Aurora_EffectsEngine_ColorSpectrum">ColorSpectrum Class</a><br /><a href="N_Aurora_EffectsEngine">Aurora.EffectsEngine Namespace</a><br />
