@@ -1,8 +1,6 @@
 # appexitmodeToStringVC Class
  
 
-\[Missing <summary> documentation for "T:Aurora.Utils.appexitmodeToStringVC"\]
-
 
 ## Inheritance Hierarchy
 <a href="http://msdn2.microsoft.com/en-us/library/e5kfa45b" target="_blank">System.Object</a><br />&nbsp;&nbsp;Aurora.Utils.appexitmodeToStringVC<br />

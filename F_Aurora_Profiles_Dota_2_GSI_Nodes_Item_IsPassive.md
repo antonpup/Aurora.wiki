@@ -1,8 +1,6 @@
 # Item.IsPassive Field
  
 
-\[Missing <summary> documentation for "F:Aurora.Profiles.Dota_2.GSI.Nodes.Item.IsPassive"\]
-
 **Namespace:**&nbsp;<a href="N_Aurora_Profiles_Dota_2_GSI_Nodes">Aurora.Profiles.Dota_2.GSI.Nodes</a><br />**Assembly:**&nbsp;Aurora (in Aurora.exe) Version: 1.0.0.0 (0.0.4.6)
 
 ## Syntax

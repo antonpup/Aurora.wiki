@@ -1,8 +1,6 @@
 # GameEvent_Aurora_Wrapper Class
  
 
-\[Missing <summary> documentation for "T:Aurora.Profiles.Aurora_Wrapper.GameEvent_Aurora_Wrapper"\]
-
 
 ## Inheritance Hierarchy
 <a href="http://msdn2.microsoft.com/en-us/library/e5kfa45b" target="_blank">System.Object</a><br />&nbsp;&nbsp;<a href="T_Aurora_Profiles_LightEvent">Aurora.Profiles.LightEvent</a><br />&nbsp;&nbsp;&nbsp;&nbsp;Aurora.Profiles.Aurora_Wrapper.GameEvent_Aurora_Wrapper<br />

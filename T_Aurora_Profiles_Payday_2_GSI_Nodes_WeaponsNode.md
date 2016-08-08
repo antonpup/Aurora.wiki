@@ -1,8 +1,6 @@
 # WeaponsNode Class
  
 
-\[Missing <summary> documentation for "T:Aurora.Profiles.Payday_2.GSI.Nodes.WeaponsNode"\]
-
 
 ## Inheritance Hierarchy
 <a href="http://msdn2.microsoft.com/en-us/library/e5kfa45b" target="_blank">System.Object</a><br />&nbsp;&nbsp;<a href="T_Aurora_Profiles_Node">Aurora.Profiles.Node</a><br />&nbsp;&nbsp;&nbsp;&nbsp;Aurora.Profiles.Payday_2.GSI.Nodes.WeaponsNode<br />

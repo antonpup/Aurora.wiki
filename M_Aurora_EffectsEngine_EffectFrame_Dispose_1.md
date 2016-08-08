@@ -1,8 +1,6 @@
 # EffectFrame.Dispose Method (Boolean)
  
 
-Releases the unmanaged resources used by the <a href="T_Aurora_EffectsEngine_EffectFrame">EffectFrame</a> and optionally releases the managed resources
-
 **Namespace:**&nbsp;<a href="N_Aurora_EffectsEngine">Aurora.EffectsEngine</a><br />**Assembly:**&nbsp;Aurora (in Aurora.exe) Version: 1.0.0.0 (0.0.4.6)
 
 ## Syntax

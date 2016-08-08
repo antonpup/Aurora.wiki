@@ -1,8 +1,6 @@
 # DeviceManager.UpdateDevices Method 
  
 
-\[Missing <summary> documentation for "M:Aurora.Devices.DeviceManager.UpdateDevices(System.Collections.Generic.Dictionary{Aurora.Devices.DeviceKeys,System.Drawing.Color},System.Boolean)"\]
-
 **Namespace:**&nbsp;<a href="N_Aurora_Devices">Aurora.Devices</a><br />**Assembly:**&nbsp;Aurora (in Aurora.exe) Version: 1.0.0.0 (0.0.4.6)
 
 ## Syntax

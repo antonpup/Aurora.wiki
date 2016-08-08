@@ -1,8 +1,6 @@
 # Abilities_Dota2.ToString Method 
  
 
-\[Missing <summary> documentation for "M:Aurora.Profiles.Dota_2.GSI.Nodes.Abilities_Dota2.ToString"\]
-
 **Namespace:**&nbsp;<a href="N_Aurora_Profiles_Dota_2_GSI_Nodes">Aurora.Profiles.Dota_2.GSI.Nodes</a><br />**Assembly:**&nbsp;Aurora (in Aurora.exe) Version: 1.0.0.0 (0.0.4.6)
 
 ## Syntax

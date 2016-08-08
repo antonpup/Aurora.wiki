@@ -16,7 +16,7 @@ public void AddPostFunction(
 
 
 #### Parameters
-&nbsp;<dl><dt>function</dt><dd>Type: <a href="T_Aurora_EffectsEngine_EffectColorFunction">Aurora.EffectsEngine.EffectColorFunction</a><br />\[Missing <param name="function"/> documentation for "M:Aurora.EffectsEngine.EffectLayer.AddPostFunction(Aurora.EffectsEngine.EffectColorFunction)"\]</dd></dl>
+&nbsp;<dl><dt>function</dt><dd>Type: EffectColorFunction<br />\[Missing <param name="function"/> documentation for "M:Aurora.EffectsEngine.EffectLayer.AddPostFunction(Aurora.EffectsEngine.EffectColorFunction)"\]</dd></dl>
 
 ## See Also
 

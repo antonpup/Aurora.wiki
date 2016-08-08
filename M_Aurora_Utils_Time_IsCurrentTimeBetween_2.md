@@ -1,8 +1,6 @@
 # Time.IsCurrentTimeBetween Method (TimeSpan, TimeSpan)
  
 
-\[Missing <summary> documentation for "M:Aurora.Utils.Time.IsCurrentTimeBetween(System.TimeSpan,System.TimeSpan)"\]
-
 **Namespace:**&nbsp;<a href="N_Aurora_Utils">Aurora.Utils</a><br />**Assembly:**&nbsp;Aurora (in Aurora.exe) Version: 1.0.0.0 (0.0.4.6)
 
 ## Syntax

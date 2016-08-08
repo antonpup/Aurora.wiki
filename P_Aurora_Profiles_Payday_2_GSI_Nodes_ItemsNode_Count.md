@@ -1,8 +1,6 @@
 # ItemsNode.Count Property 
  
 
-\[Missing <summary> documentation for "P:Aurora.Profiles.Payday_2.GSI.Nodes.ItemsNode.Count"\]
-
 **Namespace:**&nbsp;<a href="N_Aurora_Profiles_Payday_2_GSI_Nodes">Aurora.Profiles.Payday_2.GSI.Nodes</a><br />**Assembly:**&nbsp;Aurora (in Aurora.exe) Version: 1.0.0.0 (0.0.4.6)
 
 ## Syntax

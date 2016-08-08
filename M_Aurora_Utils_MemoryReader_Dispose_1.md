@@ -1,8 +1,6 @@
 # MemoryReader.Dispose Method (Boolean)
  
 
-Releases the unmanaged resources used by the <a href="T_Aurora_Utils_MemoryReader">MemoryReader</a> and optionally releases the managed resources
-
 **Namespace:**&nbsp;<a href="N_Aurora_Utils">Aurora.Utils</a><br />**Assembly:**&nbsp;Aurora (in Aurora.exe) Version: 1.0.0.0 (0.0.4.6)
 
 ## Syntax

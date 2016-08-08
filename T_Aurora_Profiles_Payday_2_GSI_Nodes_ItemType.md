@@ -1,8 +1,6 @@
 # ItemType Enumeration
  
 
-\[Missing <summary> documentation for "T:Aurora.Profiles.Payday_2.GSI.Nodes.ItemType"\]
-
 **Namespace:**&nbsp;<a href="N_Aurora_Profiles_Payday_2_GSI_Nodes">Aurora.Profiles.Payday_2.GSI.Nodes</a><br />**Assembly:**&nbsp;Aurora (in Aurora.exe) Version: 1.0.0.0 (0.0.4.6)
 
 ## Syntax

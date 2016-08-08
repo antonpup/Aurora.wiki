@@ -1,8 +1,6 @@
 # MemoryReader.ReadDouble Method (Int32, Int32[])
  
 
-\[Missing <summary> documentation for "M:Aurora.Utils.MemoryReader.ReadDouble(System.Int32,System.Int32[])"\]
-
 **Namespace:**&nbsp;<a href="N_Aurora_Utils">Aurora.Utils</a><br />**Assembly:**&nbsp;Aurora (in Aurora.exe) Version: 1.0.0.0 (0.0.4.6)
 
 ## Syntax

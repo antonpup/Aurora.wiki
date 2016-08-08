@@ -1,8 +1,6 @@
 # MapMode Enumeration
  
 
-\[Missing <summary> documentation for "T:Aurora.Profiles.CSGO.GSI.Nodes.MapMode"\]
-
 **Namespace:**&nbsp;<a href="N_Aurora_Profiles_CSGO_GSI_Nodes">Aurora.Profiles.CSGO.GSI.Nodes</a><br />**Assembly:**&nbsp;Aurora (in Aurora.exe) Version: 1.0.0.0 (0.0.4.6)
 
 ## Syntax

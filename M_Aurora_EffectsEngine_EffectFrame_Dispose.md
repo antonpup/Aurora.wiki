@@ -1,8 +1,6 @@
 # EffectFrame.Dispose Method 
  
 
-\[Missing <summary> documentation for "M:Aurora.EffectsEngine.EffectFrame.Dispose"\]
-
 **Namespace:**&nbsp;<a href="N_Aurora_EffectsEngine">Aurora.EffectsEngine</a><br />**Assembly:**&nbsp;Aurora (in Aurora.exe) Version: 1.0.0.0 (0.0.4.6)
 
 ## Syntax

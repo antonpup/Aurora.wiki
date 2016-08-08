@@ -1,8 +1,6 @@
 # UIUtils.SetSingleKey Method 
  
 
-\[Missing <summary> documentation for "M:Aurora.Utils.UIUtils.SetSingleKey(System.Windows.Controls.TextBlock,System.Collections.Generic.List{Aurora.Devices.DeviceKeys},System.Int32)"\]
-
 **Namespace:**&nbsp;<a href="N_Aurora_Utils">Aurora.Utils</a><br />**Assembly:**&nbsp;Aurora (in Aurora.exe) Version: 1.0.0.0 (0.0.4.6)
 
 ## Syntax

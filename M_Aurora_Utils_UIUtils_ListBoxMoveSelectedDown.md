@@ -1,8 +1,6 @@
 # UIUtils.ListBoxMoveSelectedDown Method 
  
 
-\[Missing <summary> documentation for "M:Aurora.Utils.UIUtils.ListBoxMoveSelectedDown(System.Windows.Controls.ListBox)"\]
-
 **Namespace:**&nbsp;<a href="N_Aurora_Utils">Aurora.Utils</a><br />**Assembly:**&nbsp;Aurora (in Aurora.exe) Version: 1.0.0.0 (0.0.4.6)
 
 ## Syntax

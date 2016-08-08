@@ -1,8 +1,6 @@
 # Command_Wrapper.key Field
  
 
-\[Missing <summary> documentation for "F:Aurora.Profiles.Command_Wrapper.key"\]
-
 **Namespace:**&nbsp;<a href="N_Aurora_Profiles">Aurora.Profiles</a><br />**Assembly:**&nbsp;Aurora (in Aurora.exe) Version: 1.0.0.0 (0.0.4.6)
 
 ## Syntax

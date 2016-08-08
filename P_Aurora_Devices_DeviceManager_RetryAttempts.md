@@ -1,8 +1,6 @@
 # DeviceManager.RetryAttempts Property 
  
 
-\[Missing <summary> documentation for "P:Aurora.Devices.DeviceManager.RetryAttempts"\]
-
 **Namespace:**&nbsp;<a href="N_Aurora_Devices">Aurora.Devices</a><br />**Assembly:**&nbsp;Aurora (in Aurora.exe) Version: 1.0.0.0 (0.0.4.6)
 
 ## Syntax

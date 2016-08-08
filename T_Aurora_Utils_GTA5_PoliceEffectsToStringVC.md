@@ -1,8 +1,6 @@
 # GTA5_PoliceEffectsToStringVC Class
  
 
-\[Missing <summary> documentation for "T:Aurora.Utils.GTA5_PoliceEffectsToStringVC"\]
-
 
 ## Inheritance Hierarchy
 <a href="http://msdn2.microsoft.com/en-us/library/e5kfa45b" target="_blank">System.Object</a><br />&nbsp;&nbsp;Aurora.Utils.GTA5_PoliceEffectsToStringVC<br />

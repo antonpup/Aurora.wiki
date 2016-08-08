@@ -5,7 +5,7 @@ Class responsible for applying EffectLayers to an EffectFrame based on GameState
 
 
 ## Inheritance Hierarchy
-<a href="http://msdn2.microsoft.com/en-us/library/e5kfa45b" target="_blank">System.Object</a><br />&nbsp;&nbsp;Aurora.Profiles.LightEvent<br />&nbsp;&nbsp;&nbsp;&nbsp;<a href="T_Aurora_Profiles_Aurora_Wrapper_GameEvent_Aurora_Wrapper">Aurora.Profiles.Aurora_Wrapper.GameEvent_Aurora_Wrapper</a><br />&nbsp;&nbsp;&nbsp;&nbsp;<a href="T_Aurora_Profiles_CSGO_GameEvent_CSGO">Aurora.Profiles.CSGO.GameEvent_CSGO</a><br />
+<a href="http://msdn2.microsoft.com/en-us/library/e5kfa45b" target="_blank">System.Object</a><br />&nbsp;&nbsp;Aurora.Profiles.LightEvent<br />&nbsp;&nbsp;&nbsp;&nbsp;<a href="T_Aurora_Profiles_Aurora_Wrapper_GameEvent_Aurora_Wrapper">Aurora.Profiles.Aurora_Wrapper.GameEvent_Aurora_Wrapper</a><br />
 **Namespace:**&nbsp;<a href="N_Aurora_Profiles">Aurora.Profiles</a><br />**Assembly:**&nbsp;Aurora (in Aurora.exe) Version: 1.0.0.0 (0.0.4.6)
 
 ## Syntax

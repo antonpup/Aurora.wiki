@@ -1,8 +1,6 @@
 # KbLayoutToStringVC.ConvertBack Method 
  
 
-\[Missing <summary> documentation for "M:Aurora.Utils.KbLayoutToStringVC.ConvertBack(System.Object,System.Type,System.Object,System.Globalization.CultureInfo)"\]
-
 **Namespace:**&nbsp;<a href="N_Aurora_Utils">Aurora.Utils</a><br />**Assembly:**&nbsp;Aurora (in Aurora.exe) Version: 1.0.0.0 (0.0.4.6)
 
 ## Syntax
