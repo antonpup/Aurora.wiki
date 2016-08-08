@@ -17,7 +17,7 @@ public void Set(
 
 
 #### Parameters
-&nbsp;<dl><dt>sequence</dt><dd>Type: KeySequence<br />KeySequence to specify what regions of the bitmap need to be changed</dd><dt>color</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/14w97wkc" target="_blank">System.Drawing.Color</a><br />Color to be used</dd></dl>
+&nbsp;<dl><dt>sequence</dt><dd>Type: <a href="T_Aurora_Settings_KeySequence">Aurora.Settings.KeySequence</a><br />KeySequence to specify what regions of the bitmap need to be changed</dd><dt>color</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/14w97wkc" target="_blank">System.Drawing.Color</a><br />Color to be used</dd></dl>
 
 ## See Also
 

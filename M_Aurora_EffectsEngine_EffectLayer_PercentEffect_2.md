@@ -20,7 +20,7 @@ public void PercentEffect(
 
 
 #### Parameters
-&nbsp;<dl><dt>spectrum</dt><dd>Type: <a href="T_Aurora_EffectsEngine_ColorSpectrum">Aurora.EffectsEngine.ColorSpectrum</a><br />The ColorSpectrum to be used as a "Progress bar"</dd><dt>sequence</dt><dd>Type: KeySequence<br />The sequence of keys that the percent effect will be drawn on</dd><dt>value</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/643eft0t" target="_blank">System.Double</a><br />The current progress value</dd><dt>total (Optional)</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/643eft0t" target="_blank">System.Double</a><br />The maxiumum progress value</dd><dt>percentEffectType (Optional)</dt><dd>Type: PercentEffectType<br />The percent effect type</dd></dl>
+&nbsp;<dl><dt>spectrum</dt><dd>Type: <a href="T_Aurora_EffectsEngine_ColorSpectrum">Aurora.EffectsEngine.ColorSpectrum</a><br />The ColorSpectrum to be used as a "Progress bar"</dd><dt>sequence</dt><dd>Type: <a href="T_Aurora_Settings_KeySequence">Aurora.Settings.KeySequence</a><br />The sequence of keys that the percent effect will be drawn on</dd><dt>value</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/643eft0t" target="_blank">System.Double</a><br />The current progress value</dd><dt>total (Optional)</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/643eft0t" target="_blank">System.Double</a><br />The maxiumum progress value</dd><dt>percentEffectType (Optional)</dt><dd>Type: <a href="T_Aurora_Settings_PercentEffectType">Aurora.Settings.PercentEffectType</a><br />The percent effect type</dd></dl>
 
 ## See Also
 

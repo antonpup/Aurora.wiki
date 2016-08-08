@@ -17,7 +17,7 @@ public void DrawFreeForm(
 
 
 #### Parameters
-&nbsp;<dl><dt>freeform</dt><dd>Type: FreeFormObject<br />The FreeFormObject that will be filled with a color</dd><dt>color</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/14w97wkc" target="_blank">System.Drawing.Color</a><br />The color to be used</dd></dl>
+&nbsp;<dl><dt>freeform</dt><dd>Type: <a href="T_Aurora_Settings_FreeFormObject">Aurora.Settings.FreeFormObject</a><br />The FreeFormObject that will be filled with a color</dd><dt>color</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/14w97wkc" target="_blank">System.Drawing.Color</a><br />The color to be used</dd></dl>
 
 ## See Also
 
