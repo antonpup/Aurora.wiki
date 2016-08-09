@@ -1,6 +1,8 @@
 # KeyUtils Class
  
 
+A class for Utilities pertaining to keys
+
 
 ## Inheritance Hierarchy
 <a href="http://msdn2.microsoft.com/en-us/library/e5kfa45b" target="_blank">System.Object</a><br />&nbsp;&nbsp;Aurora.Utils.KeyUtils<br />
@@ -17,7 +19,8 @@ The KeyUtils type exposes the following members.
 
 
 ## Methods
-&nbsp;<table><tr><th></th><th>Name</th><th>Description</th></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_Aurora_Utils_KeyUtils_GetDeviceKey">GetDeviceKey</a></td><td /></tr></table>&nbsp;
+&nbsp;<table><tr><th></th><th>Name</th><th>Description</th></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_Aurora_Utils_KeyUtils_GetDeviceKey">GetDeviceKey</a></td><td>
+Converts Forms.Keys to Devices.DeviceKeys</td></tr></table>&nbsp;
 <a href="#keyutils-class">Back to Top</a>
 
 ## See Also

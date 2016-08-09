@@ -1,6 +1,8 @@
 # Time.IsCurrentTimeBetween Method (Int32, Int32)
  
 
+Determines whether the two specified hour marks are inbetween the current time
+
 **Namespace:**&nbsp;<a href="N_Aurora_Utils">Aurora.Utils</a><br />**Assembly:**&nbsp;Aurora (in Aurora.exe) Version: 1.0.0.0 (0.0.4.6)
 
 ## Syntax
@@ -15,10 +17,10 @@ public static bool IsCurrentTimeBetween(
 
 
 #### Parameters
-&nbsp;<dl><dt>start_hour</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/td2s409d" target="_blank">System.Int32</a><br />\[Missing <param name="start_hour"/> documentation for "M:Aurora.Utils.Time.IsCurrentTimeBetween(System.Int32,System.Int32)"\]</dd><dt>end_hour</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/td2s409d" target="_blank">System.Int32</a><br />\[Missing <param name="end_hour"/> documentation for "M:Aurora.Utils.Time.IsCurrentTimeBetween(System.Int32,System.Int32)"\]</dd></dl>
+&nbsp;<dl><dt>start_hour</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/td2s409d" target="_blank">System.Int32</a><br />The starting hour</dd><dt>end_hour</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/td2s409d" target="_blank">System.Int32</a><br />The ending hour</dd></dl>
 
 #### Return Value
-Type: <a href="http://msdn2.microsoft.com/en-us/library/a28wyd50" target="_blank">Boolean</a><br />\[Missing <returns> documentation for "M:Aurora.Utils.Time.IsCurrentTimeBetween(System.Int32,System.Int32)"\]
+Type: <a href="http://msdn2.microsoft.com/en-us/library/a28wyd50" target="_blank">Boolean</a><br />A boolean representing if the current time falls between the two hours
 
 ## See Also
 

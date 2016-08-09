@@ -1,6 +1,8 @@
 # Time.GetSeconds Method 
  
 
+Gets the current seconds
+
 **Namespace:**&nbsp;<a href="N_Aurora_Utils">Aurora.Utils</a><br />**Assembly:**&nbsp;Aurora (in Aurora.exe) Version: 1.0.0.0 (0.0.4.6)
 
 ## Syntax
@@ -12,7 +14,7 @@ public static int GetSeconds()
 
 
 #### Return Value
-Type: <a href="http://msdn2.microsoft.com/en-us/library/td2s409d" target="_blank">Int32</a><br />\[Missing <returns> documentation for "M:Aurora.Utils.Time.GetSeconds"\]
+Type: <a href="http://msdn2.microsoft.com/en-us/library/td2s409d" target="_blank">Int32</a><br />The current second
 
 ## See Also
 

@@ -1,6 +1,8 @@
 # Global.logger Field
  
 
+Output logger for errors, warnings, and information
+
 **Namespace:**&nbsp;<a href="N_Aurora">Aurora</a><br />**Assembly:**&nbsp;Aurora (in Aurora.exe) Version: 1.0.0.0 (0.0.4.6)
 
 ## Syntax

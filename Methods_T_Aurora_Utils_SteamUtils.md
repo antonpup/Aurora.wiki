@@ -5,7 +5,8 @@ The <a href="T_Aurora_Utils_SteamUtils">SteamUtils</a> type exposes the followin
 
 
 ## Methods
-&nbsp;<table><tr><th></th><th>Name</th><th>Description</th></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_Aurora_Utils_SteamUtils_GetGamePath">GetGamePath</a></td><td /></tr></table>&nbsp;
+&nbsp;<table><tr><th></th><th>Name</th><th>Description</th></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_Aurora_Utils_SteamUtils_GetGamePath">GetGamePath</a></td><td>
+Retrieves a path to a specified AppID</td></tr></table>&nbsp;
 <a href="#steamutils-methods">Back to Top</a>
 
 ## See Also

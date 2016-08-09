@@ -19,7 +19,7 @@ public EffectLayer(
 
 
 #### Parameters
-&nbsp;<dl><dt>name</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/s1wwdcbf" target="_blank">System.String</a><br />A layer name</dd><dt>effect</dt><dd>Type: LayerEffects<br />An enum specifying which LayerEffect to apply</dd><dt>effect_config</dt><dd>Type: LayerEffectConfig<br />Configurations for the LayerEffect</dd><dt>rect (Optional)</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/kwafa1d7" target="_blank">System.Drawing.RectangleF</a><br />A rectangle specifying what region to apply effects in</dd></dl>
+&nbsp;<dl><dt>name</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/s1wwdcbf" target="_blank">System.String</a><br />A layer name</dd><dt>effect</dt><dd>Type: <a href="T_Aurora_Settings_LayerEffects">Aurora.Settings.LayerEffects</a><br />An enum specifying which LayerEffect to apply</dd><dt>effect_config</dt><dd>Type: LayerEffectConfig<br />Configurations for the LayerEffect</dd><dt>rect (Optional)</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/kwafa1d7" target="_blank">System.Drawing.RectangleF</a><br />A rectangle specifying what region to apply effects in</dd></dl>
 
 ## See Also
 

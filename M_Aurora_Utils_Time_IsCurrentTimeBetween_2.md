@@ -1,6 +1,8 @@
 # Time.IsCurrentTimeBetween Method (TimeSpan, TimeSpan)
  
 
+Determines whether the two specified hour and minute marks are inbetween the current time
+
 **Namespace:**&nbsp;<a href="N_Aurora_Utils">Aurora.Utils</a><br />**Assembly:**&nbsp;Aurora (in Aurora.exe) Version: 1.0.0.0 (0.0.4.6)
 
 ## Syntax
@@ -15,7 +17,7 @@ public static bool IsCurrentTimeBetween(
 
 
 #### Parameters
-&nbsp;<dl><dt>start</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/269ew577" target="_blank">System.TimeSpan</a><br />\[Missing <param name="start"/> documentation for "M:Aurora.Utils.Time.IsCurrentTimeBetween(System.TimeSpan,System.TimeSpan)"\]</dd><dt>end</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/269ew577" target="_blank">System.TimeSpan</a><br />\[Missing <param name="end"/> documentation for "M:Aurora.Utils.Time.IsCurrentTimeBetween(System.TimeSpan,System.TimeSpan)"\]</dd></dl>
+&nbsp;<dl><dt>start</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/269ew577" target="_blank">System.TimeSpan</a><br />The starting TimeSpan</dd><dt>end</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/269ew577" target="_blank">System.TimeSpan</a><br />The ending TimeSpan</dd></dl>
 
 #### Return Value
 Type: <a href="http://msdn2.microsoft.com/en-us/library/a28wyd50" target="_blank">Boolean</a><br />\[Missing <returns> documentation for "M:Aurora.Utils.Time.IsCurrentTimeBetween(System.TimeSpan,System.TimeSpan)"\]

@@ -1,7 +1,8 @@
 # Aurora Namespace
 
 ## Classes
-&nbsp;<table><tr><th></th><th>Class</th><th>Description</th></tr><tr><td>![Public class](media/pubclass.gif "Public class")</td><td><a href="T_Aurora_Global">Global</a></td><td /></tr><tr><td>![Public class](media/pubclass.gif "Public class")</td><td><a href="T_Aurora_Logger">Logger</a></td><td>
+&nbsp;<table><tr><th></th><th>Class</th><th>Description</th></tr><tr><td>![Public class](media/pubclass.gif "Public class")</td><td><a href="T_Aurora_Global">Global</a></td><td>
+Globally accessible classes and variables</td></tr><tr><td>![Public class](media/pubclass.gif "Public class")</td><td><a href="T_Aurora_Logger">Logger</a></td><td>
 A logging class</td></tr></table>
 
 ## Enumerations

@@ -8,4 +8,6 @@ A class representing a series of DeviceKeys keys or a freeform region</td></tr><
 ## Enumerations
 &nbsp;<table><tr><th></th><th>Enumeration</th><th>Description</th></tr><tr><td>![Public enumeration](media/pubenumeration.gif "Public enumeration")</td><td><a href="T_Aurora_Settings_FreeFormType">FreeFormType</a></td><td>
 The type of the FreeForm region.</td></tr><tr><td>![Public enumeration](media/pubenumeration.gif "Public enumeration")</td><td><a href="T_Aurora_Settings_KeySequenceType">KeySequenceType</a></td><td>
-The type of the KeySequence</td></tr><tr><td>![Public enumeration](media/pubenumeration.gif "Public enumeration")</td><td><a href="T_Aurora_Settings_PercentEffectType">PercentEffectType</a></td><td /></tr></table>&nbsp;
+The type of the KeySequence</td></tr><tr><td>![Public enumeration](media/pubenumeration.gif "Public enumeration")</td><td><a href="T_Aurora_Settings_LayerEffects">LayerEffects</a></td><td>
+Enum list for the layer effects</td></tr><tr><td>![Public enumeration](media/pubenumeration.gif "Public enumeration")</td><td><a href="T_Aurora_Settings_PercentEffectType">PercentEffectType</a></td><td>
+Enum list for the percent effect type</td></tr></table>&nbsp;

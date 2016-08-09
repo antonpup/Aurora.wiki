@@ -1,6 +1,8 @@
 # Time.GetSecondsSinceEpoch Method 
  
 
+Gets the seconds since the epoch
+
 **Namespace:**&nbsp;<a href="N_Aurora_Utils">Aurora.Utils</a><br />**Assembly:**&nbsp;Aurora (in Aurora.exe) Version: 1.0.0.0 (0.0.4.6)
 
 ## Syntax
@@ -12,7 +14,7 @@ public static long GetSecondsSinceEpoch()
 
 
 #### Return Value
-Type: <a href="http://msdn2.microsoft.com/en-us/library/6yy583ek" target="_blank">Int64</a><br />\[Missing <returns> documentation for "M:Aurora.Utils.Time.GetSecondsSinceEpoch"\]
+Type: <a href="http://msdn2.microsoft.com/en-us/library/6yy583ek" target="_blank">Int64</a><br />The time, in seconds, since the epoch
 
 ## See Also
 
