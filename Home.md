@@ -1,5 +1,5 @@
 # Aurora Scripting Tutorials & Guides
-* Device Scripting
+* [Device Scripting](Device-Scripting)
 * Profile Scripting
 * Tips, Tricks, and Code sniplets
 
