@@ -1,7 +1,6 @@
 # Aurora Scripting Tutorials & Guides
 * [Device Scripting](Device-Scripting)
-* Profile Scripting
-* Tips, Tricks, and Code sniplets
+* [Profile Scripting](Profile-Scripting)
 
 # Aurora Documentation
 Full documentation can be accessed from the sidebar. These are some  notable links:
