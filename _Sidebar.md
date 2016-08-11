@@ -1,3 +1,7 @@
+**Aurora Scripting**
+- [Device Scripting](Device-Scripting)
+- [Profile Scripting](Profile-Scripting)
+
 **Aurora Documentation**
 - [Aurora Namespace](N_Aurora)
   - [Global Class](T_Aurora_Global)
