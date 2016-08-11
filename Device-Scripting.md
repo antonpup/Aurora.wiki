@@ -52,7 +52,7 @@ using System.Collections.Generic;
 using System.Drawing;
 using System.Linq;
 
-public class ExampleEffect
+public class ExampleDeviceScript
 {
     public string devicename = "Example CS Device Script";
     public bool enabled = true;
