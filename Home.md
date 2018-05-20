@@ -1,3 +1,6 @@
+# Outdated
+Please note that this wiki is currently outdated and that it may not be exactly reflective of what is present in the current version of Aurora. Likely I'll redo this wiki once there is a working version of the next major release. As currently things are a mess and will be rewritten.
+
 # Aurora Scripting Tutorials & Guides
 * [Device Scripting](Device-Scripting)
 * [Profile Scripting](Profile-Scripting)
