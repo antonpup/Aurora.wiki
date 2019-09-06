@@ -1,3 +1,54 @@
+## Natively Supported Games
+* Apex Legends
+* American Truck Simulator
+* Battlefield 1
+* Battlefield 3
+* Blacklight: Retribution
+* Blade and Soul
+* Borderlands 2
+* Clone Hero
+* CS:GO
+* DOOM (2016)
+* Diablo III
+* Dishonored
+* Dota 2
+* Dying Light
+* Euro Truck Simulator 2
+* Evolve Stage 2
+* Factorio
+* Fortnite
+* Grand Theft Auto V
+* Guild Wars 2
+* Hotline Miami
+* Killing Floor 2
+* League of Legends
+* Magic: The Gathering - Duels of the Planeswalkers 2012
+* Metro: Last Light
+* Middle-earth: Shadow of Mordor
+* Minecraft
+* Move or Die
+* Osu!
+* Overwatch
+* Payday 2
+* Quake Champions
+* Quantum Conumdrum
+* Resident Evil 2 (2019)
+* Rise of the Tomb Raider
+* Robot Roller-Derby Disco Dodgeball
+* Rocket League
+* Serious Sam 3
+* Slime Rancher
+* Subnautica
+* The Division
+* The Talos Principle
+* The Witcher 3
+* Worms W.M.D
+* XCOM: Enemy Unknown
+* Warframe
+* and many more games natively supported by [Razer](https://www2.razer.com/chroma-workshop/games), [Logitech](https://www.logitechg.com/en-sg/microsite/lightsync) and [LightFX](https://eu.alienwarearena.com/groups/alienfx/links)
+
+## Supported Devices
+
 If you don't see some of these devices in the menu, select a similar one and it will probably work. Submit an issue for proper support in the interface! Devices from supported brands generally should work even if they aren't listed here.
 
 ### Asus
