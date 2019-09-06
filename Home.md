@@ -1,3 +1,3 @@
 Welcome to Aurora! We've got bits of information everywhere, please have a look at our main pages!
 
-* [Supported Devices]()
+* [Supported Devices](Supported-Devices)
