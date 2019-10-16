@@ -46,7 +46,7 @@ The main goal of Aurora is to allow RGB peripheral devices to work alongside oth
 
 Secondary goal of Aurora is to integrate RGB lighting into popular games. RGB lighting is a nifty feature that is often underused, and as a result gamers with RGB gear are unable to utilize the lighting effects that they paid for.
 
-## How do i get Overwatch Chroma lights on non razer devices?
+## How do I get Razer Chroma lights (Overwatch, Apex, etc.) on non razer devices?
 
 Note: This should work for all Aurora supported devices, not just for razer ones.
 
