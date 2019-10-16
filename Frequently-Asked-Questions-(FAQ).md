@@ -6,7 +6,7 @@ Support for all included games is tested to be sure not to trigger any anti-chea
 
 ## Are you going to support more devices?
 
-Yes, we are going to support anything that has an SDK.
+Yes, we will try to support anything that has an SDK.
 
 ## I can't find an option for my Device in the settings!
 
