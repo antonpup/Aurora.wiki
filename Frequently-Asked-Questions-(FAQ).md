@@ -60,7 +60,7 @@ Note: This should work for all Aurora supported devices, not just for razer ones
 5. Click the profile of the game you want chroma lighting to be visible on (icons on the left side of the window)
 6. Add a "Razer Chroma Layer" to the top of the layer list
 7. Open the game, and make sure it's working!
-   - 7a. OPn some Chroma games, like Overwatch, the lighting doesn't actually start until you're in-game. Because of this, make sure to go into the training range or similar when testing.
+   - 7a. Open some Chroma games, like Overwatch, the lighting doesn't actually start until you're in-game. Because of this, make sure to go into the training range or similar when testing.
 
 ### Trooubleshooting:
 1. Aurora shows the sdk as being Connected (in devices and settings) and the razer layer still doesn't work!
