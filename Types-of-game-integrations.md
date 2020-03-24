@@ -1,3 +1,10 @@
+To access values from a game to control lights with Aurora you need one of three things :
+- An official integration from Logitech, AlienFX or Razer (or something like valve GSI).
+- Making a mod for the game (only works for games that have modding).
+- Reading values from RAM like with cheat engine (doesn't work in online games that ban you).
+
+The following table lists all games aurora supports, along with the respective method used to extract effects or data.
+
 | Game                | GSI | Method                        |
 | ------------------- | --- | ----------------------------- |
 | ATS                 | ✓   | Mod                           |
